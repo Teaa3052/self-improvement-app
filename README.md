@@ -12,7 +12,7 @@ Built as a learning project. Progress is tracked in [docs/ROADMAP.md](docs/ROADM
 
 **Frontend:** React (Vite), React Router, react-hook-form, axios, Tailwind CSS, shadcn/ui
 
-**Backend:** Node.js, Express 5, PostgreSQL (`pg`, plain SQL), node-pg-migrate, zod, JWT, bcrypt, cookie-parser, helmet
+**Backend:** Node.js, Express 5, PostgreSQL (`pg`, plain SQL), node-pg-migrate, zod, JWT, bcrypt, cookie-parser, helmet, Vitest + supertest
 
 ## Project Structure
 
@@ -166,6 +166,7 @@ All errors are returned as JSON: `{ "message": "...", "errors": [{ "field": "...
 - Stats for the last 30 days: summary, completion rate per habit, best streak, day grid for daily habits
 - Separate mobile dashboard (last 5 days, weeks and months, progress ring)
 - App layout with sidebar, 404 page
+- 30 automated tests: integration (auth, habits) and unit (dates, streak)
 
 **Planned**
 
