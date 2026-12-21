@@ -2,9 +2,6 @@
 
 Checklista razvoja. Kvačicu (`[x]`) stavljaš kad je korak pregledan i commitan.
 
-**Način rada:** Claude objašnjava i zadaje zadatke, Tea piše kod, Claude pregledava.
-Za prebacivanje napiši _„preuzmi ovaj korak"_ i onda taj korak piše Claude, uz objašnjenje.
-
 ---
 
 ## Faza 0: Temelji
@@ -27,13 +24,13 @@ Za prebacivanje napiši _„preuzmi ovaj korak"_ i onda taj korak piše Claude, 
 
 ### 0.3 Backend auth
 
-- [x] `config.js` (env varijable, fail fast) // proučit
+- [x] `config.js` (env varijable, fail fast)
 - [x] Login: jedan odgovor, JWT u httpOnly cookieju, ista poruka za krivi email i krivu lozinku
 - [x] `requireAuth` middleware
 - [x] `GET /api/auth/me`, `POST /api/auth/logout`
 - [x] Zod `validate(schema)` middleware
-- [x] `AppError` + centralni `errorHandler` + 404 handler // proučit
-- [x] CORS s `credentials: true` // proučit
+- [x] `AppError` + centralni `errorHandler` + 404 handler
+- [x] CORS s `credentials: true`
 
 ### 0.4 Frontend temelji
 
@@ -48,7 +45,7 @@ Za prebacivanje napiši _„preuzmi ovaj korak"_ i onda taj korak piše Claude, 
 
 ---
 
-## Cilj do 1. 11.: navike + osnovna statistika, online
+## Okvirni datumi su za orijentaciju
 
 Okvirni datumi su za orijentaciju. Ako kasnimo više od dan-dva, ubrzavamo (Claude preuzima više koda).
 

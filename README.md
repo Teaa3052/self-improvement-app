@@ -7,6 +7,7 @@
 A full-stack web application for personal growth. It tracks daily, weekly and monthly habits with streaks and stats. A journal and plans are next.
 
 Built as a learning project. Progress is tracked in [docs/ROADMAP.md](docs/ROADMAP.md).
+Built with help from Claude Code. I wrote the auth logic, database tables, routes and habit features; configuration, error handling and CORS setup were written with Claude.
 
 ## Tech Stack
 
