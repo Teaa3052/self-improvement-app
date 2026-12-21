@@ -45,9 +45,9 @@ Checklista razvoja. Kvačicu (`[x]`) stavljaš kad je korak pregledan i commitan
 
 ---
 
-## Okvirni datumi su za orijentaciju
+## Cilj do 1. 11.: navike + osnovna statistika, online
 
-Okvirni datumi su za orijentaciju. Ako kasnimo više od dan-dva, ubrzavamo (Claude preuzima više koda).
+Okvirni datumi su za orijentaciju.
 
 ### Navike: backend (do 24. 10.)
 
